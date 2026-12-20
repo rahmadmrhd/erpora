@@ -2,6 +2,12 @@
 
 Platform ERP modular monolith dalam satu binary `erpora`, dengan modul bisnis sebagai Go module terpisah dan frontend React di satu app shell. Keputusan arsitektur ada di [`docs/adr/`](docs/adr/).
 
+## License
+
+The **erpora** core engine and open-source modules are licensed under the [Apache License 2.0](LICENSE). 
+
+Third-party add-ons and optional enterprise modules may be distributed under separate commercial or open-source licenses.
+
 ## Prasyarat
 
 - **Go 1.27.3** (toolchain dipin di `go.mod`; Go akan mengunduhnya sendiri bila perlu)
