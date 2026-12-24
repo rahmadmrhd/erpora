@@ -18,19 +18,19 @@
     "@erpora/ui": "workspace:*"
   },
   "peerDependencies": {
-    "@tanstack/react-query": "5.105.0",
+    "@tanstack/react-query": "5.108.9",
     "react": "19.3.1"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.3",
-    "@tanstack/react-query": "5.105.0",
-    "@tanstack/react-router": "1.170.46",
+    "@biomejs/biome": "2.6.11",
+    "@tanstack/react-query": "5.108.9",
+    "@tanstack/react-router": "1.171.0",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/bun": "1.4.4",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/bun": "1.5.0",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
